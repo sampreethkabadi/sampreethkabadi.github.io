@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge-graph RAG for cancer research, by Sampreeth Kabadi</title>
+<meta name="description" content="A multi-agent knowledge-graph RAG over 179,000 lung and colorectal cancer papers.">
+<link rel="canonical" href="https://sampreethkabadi.github.io/rag.html">
+<meta property="og:title" content="Knowledge-graph RAG for cancer research, by Sampreeth Kabadi">
+<meta property="og:description" content="A multi-agent knowledge-graph RAG over 179,000 lung and colorectal cancer papers.">
+<meta property="og:image" content="https://sampreethkabadi.github.io/assets/share.png">
+<meta property="og:url" content="https://sampreethkabadi.github.io/rag.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/dot.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.remove('nojs')</script>
+</head>
+<body>
+<header class="bar"><a href="index.html#iu">← Sampreeth Kabadi</a><a href="assets/Sampreeth_Kabadi_Resume.pdf">Resume</a></header>
+<div class="hero" id="root" aria-hidden="true"><canvas></canvas><div class="dot" data-dot></div></div>
+<article style="--c:var(--iu)">
+  <p class="tag"><span style="color:var(--iu)">Indiana University</span>. Fall 2026</p>
+  <h1>Ask 179,000 papers.</h1>
+  <p class="lead">No one can read every new cancer paper. I built a system that reads them, connects what they say about genes, drugs and diseases, and answers questions with sources.</p>
+  <div class="nums"><div><b>179K</b><span>lung and colorectal cancer papers from PubMed, 2021 to 2026</span></div><div><b>53M</b><span>mentions tagged across 9.1M paragraphs</span></div><div><b>2×</b><span>the F1 score of keyword rules at finding relationships</span></div></div>
+  <h2>My part</h2>
+  <p>All of it, from architecture and data collection to retrieval and evaluation. I also wrote the shared data schema for the class project.</p>
+  <h2>How it works</h2>
+  <ol class="steps" style="list-style:none;margin:0;padding:0">
+    <li><span><b>Collect.</b> Pull papers from PubMed and PMC on IU’s Big Red 200 supercomputer. Retracted papers are flagged and never used in an answer.</span></li>
+    <li><span><b>Tag.</b> A BiomedBERT model finds diseases, genes, chemicals, variants, procedures and anatomy in the text.</span></li>
+    <li><span><b>Link.</b> Mentions are matched to an ontology built on MeSH and the NCI Thesaurus, so two names for one gene count as one thing. About two-thirds find a match.</span></li>
+    <li><span><b>Connect.</b> A second model decides how two things relate: treats, targets, causes a side effect, and nine more.</span></li>
+    <li><span><b>Answer.</b> Graph, keyword search and a reranker pick the evidence. Claude writes the answer from that evidence only, with citations, and a verifier checks them.</span></li>
+  </ol>
+  <h2>What worked</h2>
+  <p>My tagger beat GLiNER-BioMed, a strong public model, on all five public test sets I tried. Neither model had trained on them. On my own test set the two tied.</p>
+  <div class="scroll"><table><thead><tr><th>Strict F1</th><th>Mine</th><th>GLiNER-BioMed</th></tr></thead><tbody>
+    <tr><td>BC5CDR (chemicals, diseases)</td><td class="me">0.776</td><td>0.692</td></tr><tr><td>NCBI Disease</td><td class="me">0.714</td><td>0.667</td></tr><tr><td>BioRED</td><td class="me">0.666</td><td>0.625</td></tr><tr><td>tmVar3 (variants)</td><td class="me">0.470</td><td>0.457</td></tr><tr><td>AnatEM (anatomy)</td><td class="me">0.365</td><td>0.350</td></tr></tbody></table></div>
+  <p style="margin-top:18px">For relationships, the model scored 0.606 F1 against 0.298 for keyword rules. An LLM made those test labels, not doctors, so treat them as a guide.</p>
+  <h2>What didn’t, yet</h2>
+  <p>Finding the right paper is still hard. In my 24-question test, the best setup had the exact paper in its top eight results 29% of the time. On that test the graph did not beat plain keyword search. Fixing retrieval is what I’m researching now.</p>
+  <h2>Tools</h2>
+  <p class="tools">Python, BiomedBERT, spaCy, MeSH, NCI Thesaurus, UMLS, MedCPT, BM25, Claude, Slurm on Big Red 200</p>
+  <p><a href="https://github.com/sampreethkabadi/cancer-kg-rag">Read the full write-up on GitHub</a>. The code stays private to the university.</p>
+  <div class="next"><a href="innoquest.html">Next: $1,500. Twice.</a><a href="mailto:samkabadi10@gmail.com">samkabadi10@gmail.com</a></div>
+</article>
+<script src="assets/dots.js"></script>
+<script>(function(){function run(){OneDot.mount(document.getElementById('root'),'hero',{steps:[['papers','map']]});}document.fonts.load("700 200px 'Inter Tight'").then(run,run);})();</script>
+</body>
+</html>

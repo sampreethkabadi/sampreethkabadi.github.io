@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid pricing at Quill, by Sampreeth Kabadi</title>
+<meta name="description" content="A rules-based pricing engine in Snowflake SQL that cut bid pricing from 2+ hours to 40 seconds.">
+<link rel="canonical" href="https://sampreethkabadi.github.io/quill.html">
+<meta property="og:title" content="Bid pricing at Quill, by Sampreeth Kabadi">
+<meta property="og:description" content="A rules-based pricing engine in Snowflake SQL that cut bid pricing from 2+ hours to 40 seconds.">
+<meta property="og:image" content="https://sampreethkabadi.github.io/assets/share.png">
+<meta property="og:url" content="https://sampreethkabadi.github.io/quill.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/dot.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.remove('nojs')</script>
+</head>
+<body>
+<header class="bar"><a href="index.html#quill">← Sampreeth Kabadi</a><a href="assets/Sampreeth_Kabadi_Resume.pdf">Resume</a></header>
+<div class="hero" id="root" aria-hidden="true"><canvas></canvas><div class="dot" data-dot></div></div>
+<article style="--c:var(--quill)">
+  <p class="tag"><span style="color:var(--quill)">Quill</span>, a <span class="red">Staples</span> company. Summer 2026</p>
+  <h1>2 hours to 40 seconds.</h1>
+  <p class="lead">Large customers ask Quill for a price on a whole list of products. Working out each bid took an analyst two hours or more. I built the engine that does it now.</p>
+  <div class="nums"><div><b>40 sec</b><span>per bid, down from 2+ hours</span></div><div><b>$124K</b><span>added margin across six bids, about 3 points a bid</span></div><div><b>800M+</b><span>rows joined from six production tables</span></div></div>
+  <h2>The problem</h2>
+  <p>Two to five bids came in every week. For each one, someone looked up costs, past sales and margins by hand, then judged every price. It was slow, and it all depended on manual work.</p>
+  <h2>What I built</h2>
+  <ol class="steps" style="list-style:none;margin:0;padding:0">
+    <li><span><b>One table to trust.</b> I joined six production tables in Snowflake SQL, so every cost, sale and margin for a bid sits in one place.</span></li>
+    <li><span><b>The team’s rules, written down.</b> I sat with pricing, sales and data science to turn what lived in people’s heads into clear rules.</span></li>
+    <li><span><b>An engine that prices every line.</b> It recovers margin where there is room, and guardrails stop it from pushing a price so far that we lose the bid.</span></li>
+  </ol>
+  <h2>Two more tools from the same summer</h2>
+  <p><b>Rebate automation.</b> Type in one customer number and get a finished rebate sheet with six spending tiers. It replaced about two hours of work per request, three to five times a week.</p>
+  <p><b>A price agent in Microsoft Teams.</b> Ask for up to 20 products in one message. It gives back roughly 55 to 60 analyst hours a year.</p>
+  <h2>What I’d do next</h2>
+  <p>Learn from the bids we won and lost. I designed a machine learning layer (XGBoost) for this, but the internship ended before I could build it. What shipped is the rules engine.</p>
+  <h2>Tools</h2>
+  <p class="tools">Snowflake, SQL, Python, Copilot Studio, Power Automate, Office Scripts</p>
+  <div class="next"><a href="rag.html">Next: Ask 179,000 papers</a><a href="mailto:samkabadi10@gmail.com">samkabadi10@gmail.com</a></div>
+</article>
+<script src="assets/dots.js"></script>
+<script>(function(){function run(){OneDot.mount(document.getElementById('root'),'hero',{steps:[['sheets','price']]});}document.fonts.load("700 200px 'Inter Tight'").then(run,run);})();</script>
+</body>
+</html>

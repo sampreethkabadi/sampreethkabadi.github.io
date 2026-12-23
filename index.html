@@ -1,348 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Sampreeth Kabadi</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Sampreeth Kabadi</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Sampreeth</h1>
-        <p class="section__text__p2">Data Scientist</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/SampreethKabadi_Resume2024.pdf', '_blank', 'noopener,noreferrer')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <a href="https://www.linkedin.com/in/sampreethkabadi/" target="_blank" rel="noopener noreferrer">
-            <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon" />
-          </a>
-          <a href="https://github.com/sampreethkabadi" target="_blank" rel="noopener noreferrer">
-            <img src="./assets/github.png" alt="My Github profile" class="icon" />
-          </a>
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/sam.jpg"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years<br />Data Scientist</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.E. Computer Science & Engineering Degree<br />M.Sc. in Data Science</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-              reprehenderit et laborum, rem, dolore eum quod voluptate
-              exercitationem nobis, nihil esse debitis maxime facere minus sint
-              delectus velit in eos quo officiis explicabo deleniti dignissimos.
-              Eligendi illum libero dolorum cum laboriosam corrupti quidem,
-              reiciendis ea magnam? Nulla, impedit fuga!
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Data Science</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Machine Learning</h3>
-<!--                  <p>Experienced</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Data Visualization</h3>
-<!--                  <p>Experienced</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>NLP</h3>
-<!--                  <p>Intermediate</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-<!--                  <p>Intermediate</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Computer Vision</h3>
-<!--                  <p>Intermediate</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-<!--                  <p>Intermediate</p>-->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>GenAI</h3>
-<!--                  <p>Intermediate</p>-->
-                </div>
-              </article>
-<!--              <article>-->
-<!--                <img-->
-<!--                  src="./assets/checkmark.png"-->
-<!--                  alt="Experience icon"-->
-<!--                  class="icon"-->
-<!--                />-->
-<!--                <div>-->
-<!--                  <h3>Prompt Engineering</h3>-->
-<!--&lt;!&ndash;                  <p>Intermediate</p>&ndash;&gt;-->
-<!--                </div>-->
-<!--              </article>-->
-            </div>
-          </div>
-<!--          <div class="details-container">-->
-<!--            <h2 class="experience-sub-title">Frontend Development</h2>-->
-<!--            <div class="article-container">-->
-<!--              <article>-->
-<!--                <img-->
-<!--                  src="./assets/checkmark.png"-->
-<!--                  alt="Experience icon"-->
-<!--                  class="icon"-->
-<!--                />-->
-<!--                <div>-->
-<!--                  <h3>PostgreSQL</h3>-->
-<!--                  <p>Basic</p>-->
-<!--                </div>-->
-<!--              </article>-->
-<!--              <article>-->
-<!--                <img-->
-<!--                  src="./assets/checkmark.png"-->
-<!--                  alt="Experience icon"-->
-<!--                  class="icon"-->
-<!--                />-->
-<!--                <div>-->
-<!--                  <h3>Node JS</h3>-->
-<!--                  <p>Intermediate</p>-->
-<!--                </div>-->
-<!--              </article>-->
-<!--              <article>-->
-<!--                <img-->
-<!--                  src="./assets/checkmark.png"-->
-<!--                  alt="Experience icon"-->
-<!--                  class="icon"-->
-<!--                />-->
-<!--                <div>-->
-<!--                  <h3>Express JS</h3>-->
-<!--                  <p>Intermediate</p>-->
-<!--                </div>-->
-<!--              </article>-->
-<!--              <article>-->
-<!--                <img-->
-<!--                  src="./assets/checkmark.png"-->
-<!--                  alt="Experience icon"-->
-<!--                  class="icon"-->
-<!--                />-->
-<!--                <div>-->
-<!--                  <h3>Git</h3>-->
-<!--                  <p>Intermediate</p>-->
-<!--                </div>-->
-<!--              </article>-->
-<!--            </div>-->
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-<section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img src="./assets/project-1.png" alt="Project 1" class="project-img" />
-            </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                <button class="btn btn-color-2 project-btn">Github</button>
-              </a>
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                <button class="btn btn-color-2 project-btn">Live Demo</button>
-              </a>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img src="./assets/project-2.png" alt="Project 2" class="project-img" />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                <button class="btn btn-color-2 project-btn">Github</button>
-              </a>
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                <button class="btn btn-color-2 project-btn">Live Demo</button>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:samkabadi10@gmail.com">samkabadi10@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/sampreethkabadi/">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2025 Sampreeth Kabadi. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sampreeth Kabadi, data scientist</title>
+<meta name="description" content="Data scientist. I find the signal in messy data: pricing engines, knowledge graphs and RAG, and tools people use.">
+<link rel="canonical" href="https://sampreethkabadi.github.io/">
+<meta property="og:title" content="Sampreeth Kabadi, data scientist">
+<meta property="og:description" content="Data scientist. I find the signal in messy data: pricing engines, knowledge graphs and RAG, and tools people use.">
+<meta property="og:image" content="https://sampreethkabadi.github.io/assets/share.png">
+<meta property="og:url" content="https://sampreethkabadi.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/dot.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.remove('nojs')</script>
+</head>
+<body>
+<div class="home" id="root" tabindex="-1">
+  <canvas aria-hidden="true"></canvas>
+  <div class="dot" data-dot aria-hidden="true"></div>
+  <main>
+    <p class="who"><img src="assets/me.jpg" width="44" height="44" alt="Sampreeth smiling, in sunglasses"><span><b style="color:var(--ink)">Sampreeth Kabadi</b>Data scientist, open to roles from May 2027</span></p>
+    <div class="col" data-scroll>
+      <h1>Most of it is noise. I find the part that isn’t.</h1>
+      <ul class="names">
+        <li>
+          <button class="pick" id="quill" data-go="1" style="--c:var(--quill)"><span class="nm">Quill</span><span class="ln">a <span class="red">Staples</span> company</span></button>
+          <div class="fold"><div>
+            <h2>2 hours to 40 seconds.</h2>
+            <p>800 million rows in, one bid price out. My rules engine in Snowflake SQL added about <b>$124K in margin</b> across six bids.</p>
+            <div class="go"><a href="quill.html">Read the 1-minute story</a></div>
+          </div></div>
+        </li>
+        <li>
+          <button class="pick" id="iu" data-go="2" style="--c:var(--iu)"><span class="nm">Indiana University</span><span class="ln">knowledge-graph RAG</span></button>
+          <div class="fold"><div>
+            <h2>Ask 179,000 papers.</h2>
+            <p>Cancer research you can question, with cited answers. I built it end to end and tagged <b>53 million mentions</b> of genes, drugs and diseases.</p>
+            <div class="go"><a href="rag.html">Read the 1-minute story</a><a href="https://github.com/sampreethkabadi/cancer-kg-rag">GitHub</a></div>
+          </div></div>
+        </li>
+        <li>
+          <button class="pick" id="highpeak" data-go="3" style="--c:var(--teal)"><span class="nm">High Peak Software</span><span class="ln">3 years, NLP and LLMs</span></button>
+          <div class="fold"><div>
+            <h2>90% less labeling by hand.</h2>
+            <p>GPT-4 names the topics that BERTopic finds in <b>10,000+ documents a day</b>, so people no longer do. Cleaner OCR cut the noise in those documents by 70%.</p>
+          </div></div>
+        </li>
+        <li>
+          <button class="pick" id="innoquest" data-go="4" style="--c:var(--gold)"><span class="nm">InnoQuest</span><span class="ln">two years, two prizes</span></button>
+          <div class="fold"><div>
+            <h2>$1,500. Twice.</h2>
+            <p>2nd place at IU’s InnoQuest <b>back to back</b>: Intellivine in 2025, Melon in 2026. Yes, second both times. I’m not over it.</p>
+            <div class="go"><a href="innoquest.html">See both projects</a></div>
+          </div></div>
+        </li>
+        <li>
+          <button class="pick" id="more" data-go="5" style="--c:#C93A12"><span class="nm">More work</span><span class="ln">five projects</span></button>
+          <div class="fold"><div>
+            <ul class="mini">
+              <li><b>Teams price agent</b> 20 prices in one message</li>
+              <li><b>Rebate automation</b> 2 hours of work, one input</li>
+              <li><b>Promotion study</b> 1,812 EFL players, plus NBA</li>
+              <li><b><a href="https://github.com/sampreethkabadi/gigi-juno">Juno</a></b> Robot that helps kids take medicine</li>
+              <li><b>Planner, made accessible</b> For work after concussion</li>
+            </ul>
+          </div></div>
+        </li>
+        <li>
+          <button class="pick" id="crane" data-go="6" style="--c:var(--plum)"><span class="nm">Off the clock</span><span class="ln">fold, hike, cook</span></button>
+          <div class="fold"><div>
+            <h2>I fold paper cranes.</h2>
+            <p>When I’m not folding, I’m hiking or experimenting in the kitchen. I’d also love to coach undergrads through the things I hesitated on in my own bachelor’s.</p>
+            <div class="go"><a href="mailto:samkabadi10@gmail.com?subject=About%20that%20crane">Email me about the crane</a><a href="https://www.linkedin.com/in/sampreethkabadi/">LinkedIn</a></div>
+          </div></div>
+        </li>
+      </ul>
+    </div>
+    <div class="foot"><a href="assets/Sampreeth_Kabadi_Resume.pdf">Resume</a><a href="mailto:samkabadi10@gmail.com"><span class="lg">samkabadi10@gmail.com</span><span class="sm">Email</span></a><a href="https://www.linkedin.com/in/sampreethkabadi/">LinkedIn</a><a href="https://github.com/sampreethkabadi">GitHub</a></div>
+  </main>
+</div>
+<script src="assets/dots.js"></script>
+<script>
+(function(){
+  var root=document.getElementById('root'),keys=['','quill','iu','highpeak','innoquest','more','crane'],start=Math.max(0,keys.indexOf(location.hash.slice(1)));
+  function run(){OneDot.mount(root,'pick',{start:start,onStep:function(i){history.replaceState(null,'',i?'#'+keys[i]:location.pathname);var c=root.querySelector('.pick[aria-current]');if(c)setTimeout(function(){c.parentNode.scrollIntoView({block:'nearest'});},650);}});}
+  document.fonts.load("700 200px 'Inter Tight'").then(run,run);
+})();
+</script>
+</body>
 </html>
